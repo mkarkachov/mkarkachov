@@ -1,19 +1,25 @@
 # Mykhailo Karkachov
 
-Senior Full-Stack Engineer, 15+ years. Currently acting CTO at a small US startup, where I lead a team of 10 and still ship production code every week.
+Senior full-stack engineer with 15+ years of experience, most of it remote with US companies. Since 2023 I have worked in regulated healthcare and payments, mainly in TypeScript, Node.js, React and PostgreSQL on AWS and Google Cloud.
 
-The work I keep coming back to is the unglamorous kind. Payment flows that must not lose money, event pipelines where a wrong number turns into wrong revenue reporting, and queries that fall over at peak load. 15 of those years were remote with US-based teams, from Europe.
+I work at Encyrcle, a HIPAA-regulated healthcare B2B SaaS. I joined as a senior engineer and took on the Acting CTO role with a team of 10, while still writing much of the production code. I split parts of the monolith into services with their own databases and moved high-volume messaging onto BullMQ queues built for at-least-once delivery. Together with the wider infrastructure work, that cut AWS costs by about 40%.
 
-Open to senior and lead engineering roles, remote or in Valencia.
+Before that I built payments for a regulated consumer platform: Apple Pay and Google Pay through CyberSource, 3-D Secure, capture after fulfillment, reversals, risk-based KYC and fraud scoring.
+
+I care about systems that stay correct under retries and load, releases that do not need a hero, and code the next engineer can change safely.
+
+Based in Valencia, Spain.
 
 ## What I work with
 
-- TypeScript and Node.js, NestJS, Express, Python and FastAPI
+- TypeScript and Node.js, NestJS, Express, some Python and FastAPI
 - React, Next.js, React Native
-- PostgreSQL, ClickHouse, MongoDB, Redis, Kafka
-- AWS and Google Cloud, Docker, CI/CD, observability, cloud cost control
-- Payments and risk, Apple Pay, Google Pay, KYC, fraud prevention, analytics
-- LLM features in production, AI agents, AI-assisted engineering workflows
+- PostgreSQL, Redis, BigQuery, ClickHouse, MongoDB
+- BullMQ, Pub/Sub, Kafka, webhooks, idempotency, retries with backoff
+- AWS and Google Cloud, Docker, GitLab CI, GitHub Actions, Cloudflare, Sentry
+- Card payments, Apple Pay, Google Pay, 3-D Secure, KYC, fraud scoring
+- OpenAI and Anthropic APIs, AI agents, RoBERTa fine-tuning in SageMaker
+- Claude Code, Codex and Devin for day-to-day engineering
 
 ## Public work
 
